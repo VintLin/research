@@ -1,0 +1,72 @@
+<!DOCTYPE html><html lang="zh-CN" data-astro-cid-duzrsoql> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#ffffff"><title>研究协作台 | Vint</title><meta name="description" content="实证研究数据库与实验方案审定统一入口"><script>
+      (() => {
+        const storageKey = "vint-color-scheme";
+        let isDark = false;
+        try {
+          const saved = localStorage.getItem(storageKey);
+          isDark =
+            saved === "dark" ||
+            (saved !== "light" &&
+              typeof window.matchMedia === "function" &&
+              window.matchMedia("(prefers-color-scheme: dark)").matches);
+        } catch {
+          isDark = false;
+        }
+        document.documentElement.dataset.theme = isDark ? "dark" : "light";
+        document.documentElement.classList.toggle("dark", isDark);
+        document
+          .querySelector('meta[name="theme-color"]')
+          ?.setAttribute("content", isDark ? "#050505" : "#ffffff");
+      })();
+    </script><link rel="stylesheet" href="/research/_astro/index.CTI_ACdg.css"></head> <body data-astro-cid-duzrsoql> <header class="site-header" data-astro-cid-duzrsoql> <div class="site-header-inner" style="max-width: 54rem;" data-astro-cid-duzrsoql> <nav aria-label="Breadcrumb" class="breadcrumb" data-astro-cid-duzrsoql> <a href="https://vintlin.com/" class="breadcrumb-root" data-astro-cid-duzrsoql>vintlin.com</a> <span aria-hidden="true" class="breadcrumb-sep" data-astro-cid-duzrsoql>/</span> <a href="/research/" class="breadcrumb-app" data-astro-cid-duzrsoql>研究协作台</a> </nav> <div class="header-actions" data-astro-cid-duzrsoql> <button id="btn-lock" type="button" class="lock-btn hidden" aria-label="锁定并退出全部调研入口会话" data-astro-cid-duzrsoql> <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" data-astro-cid-duzrsoql> <rect width="18" height="11" x="3" y="11" rx="2" ry="2" data-astro-cid-duzrsoql></rect> <path d="M7 11V7a5 5 0 0 1 10 0v4" data-astro-cid-duzrsoql></path> </svg> <span data-astro-cid-duzrsoql>锁定</span> </button> <button id="btn-theme" type="button" class="icon-btn" aria-label="切换浅色或深色主题" data-astro-cid-duzrsoql> <svg id="icon-moon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" data-astro-cid-duzrsoql> <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" data-astro-cid-duzrsoql></path> </svg> <svg id="icon-sun" class="hidden" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" data-astro-cid-duzrsoql> <circle cx="12" cy="12" r="4" data-astro-cid-duzrsoql></circle> <path d="M12 2v2M12 20v2m-7.07-15.07 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2m-15.07 7.07 1.41-1.41m11.32-11.32 1.41-1.41" data-astro-cid-duzrsoql></path> </svg> </button> </div> </div> </header> <main class="hub-main" data-astro-cid-duzrsoql> <!-- Gate View --> <section id="gate-view" class="gate-wrap" aria-label="研究协作台统一密码登录" data-astro-cid-duzrsoql> <div class="gate-header" data-astro-cid-duzrsoql> <p class="ds-section-label" data-astro-cid-duzrsoql>单次验证 · 同源免密通行</p> <h1 class="gate-title" data-astro-cid-duzrsoql>研究协作台</h1> <p class="gate-desc" data-astro-cid-duzrsoql>
+输入一次访问密码，即可在同一浏览器会话内免密进入「儿童友好城市」与「AI 生育决策咨询」全部调研界面。
+</p> </div> <form id="gate-form" class="ds-frame" autocomplete="off" data-astro-cid-duzrsoql> <div class="gate-row" data-astro-cid-duzrsoql> <div class="gate-label-row" data-astro-cid-duzrsoql> <label for="gate-password" class="gate-label" data-astro-cid-duzrsoql> <span class="ds-section-label" data-astro-cid-duzrsoql>01</span> <span data-astro-cid-duzrsoql>统一访问密码</span> </label> <span class="ds-section-label" data-astro-cid-duzrsoql>AES-256-GCM</span> </div> <input id="gate-password" type="password" class="ds-input" placeholder="输入研究协作台统一访问密码" required autofocus data-astro-cid-duzrsoql> <p id="gate-error" class="gate-error" role="alert" data-astro-cid-duzrsoql></p> </div> <div class="gate-row gate-foot" data-astro-cid-duzrsoql> <button id="gate-submit" type="submit" class="ds-btn-primary" data-astro-cid-duzrsoql>解锁进入首页</button> <span id="gate-status" class="ds-section-label" data-astro-cid-duzrsoql>本地解密</span> </div> </form> </section> <!-- Unlocked Hub Homepage --> <section id="hub-view" class="hidden" data-base-url="/research/" aria-label="调研项目目录" data-astro-cid-duzrsoql> <div class="hero-block" data-astro-cid-duzrsoql> <div class="hero-eyebrow" data-astro-cid-duzrsoql> <span class="pill-soft pill-emerald" data-astro-cid-duzrsoql>会话已解锁</span> <span class="ds-section-label" data-astro-cid-duzrsoql>同源免密跳转 · 点击下方任意课题进入</span> </div> <h1 class="hero-title" id="hub-title" data-astro-cid-duzrsoql>研究协作台</h1> <p class="hero-lead" id="hub-subtitle" data-astro-cid-duzrsoql>
+已通过本地解密验证，当前浏览器标签页内切换各个调研项目无需重复输入密码。
+</p> </div> <div class="ds-frame grid-2x2" id="hub-projects" data-astro-cid-duzrsoql></div> <div class="hub-foot" data-astro-cid-duzrsoql> <span class="ds-section-label" data-astro-cid-duzrsoql>数据均以 AES-256-GCM 静态加密存储于浏览器本地解密</span> <span class="ds-section-label" data-astro-cid-duzrsoql>右上角「锁定」可一键清空全部课题会话</span> </div> </section> </main> <div class="progressive-blur-bottom" aria-hidden="true" data-astro-cid-duzrsoql></div> <script>
+      (() => {
+        const storageKey = "vint-color-scheme";
+        const btn = document.getElementById("btn-theme");
+        const moon = document.getElementById("icon-moon");
+        const sun = document.getElementById("icon-sun");
+
+        function syncThemeUI() {
+          const isDark = document.documentElement.classList.contains("dark");
+          if (moon && sun) {
+            moon.classList.toggle("hidden", isDark);
+            sun.classList.toggle("hidden", !isDark);
+          }
+          document
+            .querySelector('meta[name="theme-color"]')
+            ?.setAttribute("content", isDark ? "#050505" : "#ffffff");
+        }
+
+        syncThemeUI();
+        btn?.addEventListener("click", () => {
+          const nextDark = !document.documentElement.classList.contains("dark");
+          document.documentElement.dataset.theme = nextDark ? "dark" : "light";
+          document.documentElement.classList.toggle("dark", nextDark);
+          try {
+            localStorage.setItem(storageKey, nextDark ? "dark" : "light");
+          } catch {}
+          syncThemeUI();
+        });
+      })();
+    </script> <script type="module">const C=new TextEncoder,l="vint-research:access-pwd",d="cfc:access-pwd";function L(){try{return sessionStorage.getItem(l)||sessionStorage.getItem(d)}catch{return null}}function A(t){try{sessionStorage.setItem(l,t),sessionStorage.setItem(d,t)}catch{}}function p(){try{sessionStorage.removeItem(l),sessionStorage.removeItem(d)}catch{}}async function $(t){const s=new DecompressionStream("gzip"),n=new Blob([t]).stream().pipeThrough(s);return await new Response(n).text()}async function K(t,s,n){const a=await crypto.subtle.importKey("raw",C.encode(t),"PBKDF2",!1,["deriveKey"]);return await crypto.subtle.deriveKey({name:"PBKDF2",salt:s,iterations:n,hash:"SHA-256"},a,{name:"AES-GCM",length:256},!1,["decrypt"])}async function k(t,s,n){const a=await fetch(t,{cache:"no-cache"});if(!a.ok)throw new Error(`数据加载失败 (${a.status})`);const e=new Uint8Array(await a.arrayBuffer());if(e.byteLength<52)throw new Error("数据包格式无效");if(String.fromCharCode(e[0],e[1],e[2],e[3])!==s)throw new Error("数据包版本不匹配");const E=new DataView(e.buffer,e.byteOffset,e.byteLength).getUint32(4,!1),v=e.slice(8,24),S=e.slice(24,36),I=e.slice(36),B=await K(n,v,E);let h;try{h=await crypto.subtle.decrypt({name:"AES-GCM",iv:S},B,I)}catch{throw new Error("访问密码不正确，请重试")}const x=await $(new Uint8Array(h));return JSON.parse(x)}const w=document.getElementById("gate-view"),u=document.getElementById("hub-view"),U=document.getElementById("gate-form"),c=document.getElementById("gate-password"),o=document.getElementById("gate-error"),g=document.getElementById("gate-submit"),f=document.getElementById("gate-status"),i=document.getElementById("btn-lock"),_=u.dataset.baseUrl||"/research/";function r(t){return t.replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;")}function D(t){const s=document.getElementById("hub-title"),n=document.getElementById("hub-subtitle"),a=document.getElementById("hub-projects");s&&(s.textContent=t.title),n&&(n.textContent=t.subtitle),a&&(a.innerHTML=t.projects.map(e=>{const m=e.status_tone==="emerald"?"pill-emerald":e.status_tone==="amber"?"pill-amber":"pill-blue";return`
+              <div class="grid-2x2-cell hub-cell">
+                <a class="hub-card-link" href="${r(e.href)}">
+                  <div style="display: flex; flex-direction: column; gap: 0.55rem;">
+                    <div class="cell-head">
+                      <span class="ds-section-label">${r(e.index)} · ${r(e.code)}</span>
+                      <span class="pill-soft ${m}">${r(e.status)}</span>
+                    </div>
+                    <h2 class="cell-title" style="font-size: 1.0625rem;">${r(e.title)}</h2>
+                    <p class="hub-meta">${r(e.metrics)}</p>
+                    <p class="cell-body">${r(e.summary)}</p>
+                  </div>
+                  <div class="hub-cta-row">
+                    <span>${r(e.cta)}</span>
+                    <span class="hub-arrow" aria-hidden="true">→</span>
+                  </div>
+                </a>
+              </div>
+            `}).join(""))}async function b(t,s=!1){g.disabled=!0,f.textContent="解密中…",o.textContent="";try{const n=await k(`${_}data/manifest.enc`,"HUB1",t);A(t),w.classList.add("hidden"),u.classList.remove("hidden"),i.classList.remove("hidden"),D(n)}catch(n){s||(p(),o.textContent=n instanceof Error?n.message:"密码错误或数据损坏",c.select())}finally{g.disabled=!1,f.textContent="本地解密"}}U.addEventListener("submit",t=>{t.preventDefault();const s=c.value.trim();s&&b(s,!1)});i.addEventListener("click",()=>{p(),u.classList.add("hidden"),i.classList.add("hidden"),w.classList.remove("hidden"),c.value="",o.textContent="",c.focus()});const y=L();y&&b(y,!0);</script> </body> </html>
